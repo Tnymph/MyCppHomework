@@ -47,7 +47,7 @@ int main() {
 	// 记录小数部分，原理同上
 	decimalPoint = pos;
 	for (pos += 1;(rawInput[pos] != '\0') && (pos < maxLength);pos++) {
-		sum += double(int(rawInput[pos]) - 48) / (10 * (pos - decimalPoint));
+		sum += double(int(rawInput[pos]) - 48) / pow(10 , (pos - decimalPoint));
 	}
 
 	// 加符号输出

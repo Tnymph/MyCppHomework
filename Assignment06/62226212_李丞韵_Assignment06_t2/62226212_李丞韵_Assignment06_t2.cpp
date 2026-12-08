@@ -8,8 +8,8 @@ int main() {
 	int p1 = 0;
 
 	cout << "输入两行字符，第二行不可为空" << endl;
-	cin.getline(line1, 100);
-	cin.getline(line2, 100);
+	cin.getline(line1, 101);
+	cin.getline(line2, 101);
 
 	if (line2[0] == '\0') {
 		cout << "第二行不可为空";
@@ -21,15 +21,18 @@ int main() {
 	int length2 = 0;
 	for (;line2[length2] != '\0'; length2++);
 
-	if (length1 == 0)
+	if (length1 == 0) {
 		cout << "第一行字符已被完全删除！";
+		return 0;
+	}
 
 	for (;line1[p1] != '\0'; p1++) {
 		deletePoint[p1] = true;
-		for (int p2 = 0; line2[p2] != '\0'; p2++) {
+		int p2 = 0;
+		for (; line2[p2] != '\0'; p2++) {
 			if (line2[p2] != line1[p1 + p2]) {
 				deletePoint[p1] = false;
-				p1 += p2;
+				p2 = 0;
 				break;
 			}
 		}
@@ -67,5 +70,5 @@ int main() {
 	ababcc
 	第一次删除abc, 剩余abc, 从b开始查找, 找不到符合要求的字串
 
-	若字串长度大于1，则每次成功删除后，都从i - L + 1处开始新一轮查找
+	若字串长度大于1，则每次成功删除后，都从max(0,i - L + 1)处开始新一轮查找
 */
