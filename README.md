@@ -35,3 +35,15 @@
 &emsp;&emsp;2\. [用有参函数查找自幂数](./Assignment05/62226212_李丞韵_Assignment05_t2)  
 &emsp;&emsp;3\. [用引用传递实现仓库库存调拨(附加思考题)](./Assignment05/62226212_李丞韵_Assignment05_t3)  
 &emsp;&emsp;4\. [用梯形法求定积分](./Assignment05/62226212_李丞韵_Assignment05_t4)  
+
+2026.12.7 第六次提交:<br>
+&emsp;&emsp;1\. [开关灯模拟](./Assignment06/62226212_李丞韵_Assignment06_t1)  
+&emsp;&emsp;2\. [删除字符串中的指定内容(附加思考题)](./Assignment06/62226212_李丞韵_Assignment06_t2)  
+&emsp;&emsp;3\. [围圈报数](./Assignment06/62226212_李丞韵_Assignment06_t3)  
+&emsp;&emsp;4\. [将数字字符串转换为数值](./Assignment06/62226212_李丞韵_Assignment06_t4)  
+
+2026.12.8 第七次提交:<br>
+&emsp;&emsp;1\. [将一个偶数表示为两个素数之和](./Assignment07/62226212_李丞韵_Assignment07_t1)  
+&emsp;&emsp;2\. [两个分数相加](./Assignment07/62226212_李丞韵_Assignment07_t2)  
+&emsp;&emsp;3\. [递归计算多项式并记录调用次数](./Assignment07/62226212_李丞韵_Assignment07_t3)  
+&emsp;&emsp;4\. [递归生成字符的全排列(附加思考题)](./Assignment07/62226212_李丞韵_Assignment07_t4)  
